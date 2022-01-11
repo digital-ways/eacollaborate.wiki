@@ -1,1 +1,1 @@
-Welcome to the eacollaborate wiki!
+[EACollaborate](https://www.eacollaborate.com)
